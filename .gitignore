@@ -1,0 +1,23 @@
+# Swift / SPM
+.DS_Store
+/.build
+/Packages
+.swiftpm/
+DerivedData/
+xcuserdata/
+*.xcodeproj
+*.xcworkspace
+.netrc
+
+# IDE
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+
+# OS
+Thumbs.db
+*.swp
+*~
